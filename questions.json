@@ -1,0 +1,314 @@
+{
+  "exam_name": "Health Assessment — الامتحان الشامل",
+  "exam_password": "2005",
+  "video_filename": "lecture.mp4",
+  "created_by": "Mohamed Salah",
+  "time_per_question": 60,
+  "questions": [
+    {
+      "id": 1,
+      "question_id": "HA0001",
+      "sequential_number": 1,
+      "question_type": "mcq",
+      "question_text": "What is the primary purpose of performing a health assessment?",
+      "highlight_terms": ["health assessment", "purpose"],
+      "options": {
+        "A": "To diagnose diseases only",
+        "B": "To identify actual and potential health problems and establish baseline data",
+        "C": "To prescribe medications",
+        "D": "To perform surgical procedures"
+      },
+      "correct_answer": "B",
+      "explanation_egyptian": "الـ <b>health assessment</b> هو عملية شاملة بتتم عشان نجمع معلومات عن الحالة الصحية للمريض. الهدف الأساسي هو <mark class=\"hl\">تحديد المشاكل الصحية الحالية والمحتملة</mark> وتأسيس بيانات أساسية لمتابعة المريض. الإجابة الصحيحة هي <b>B</b> لأنها بتغطي الاتنين: تحديد المشاكل وتأسيس البيانات الأساسية.",
+      "lecture_name": "Introduction on health assessment 1",
+      "page_number": "8",
+      "difficulty": "easy",
+      "has_image": false
+    },
+    {
+      "id": 2,
+      "question_id": "HA0002",
+      "sequential_number": 2,
+      "question_type": "mcq",
+      "question_text": "Which of the following is an example of subjective data?",
+      "highlight_terms": ["subjective data"],
+      "options": {
+        "A": "Blood pressure reading of 120/80 mmHg",
+        "B": "Temperature of 37°C",
+        "C": "Patient reports feeling severe pain in the abdomen",
+        "D": "Heart rate of 72 beats per minute"
+      },
+      "correct_answer": "C",
+      "explanation_egyptian": "الـ <b>subjective data</b> (البيانات الذاتية) هي المعلومات اللي المريض بيبلغنا بيها عن حالته. الألم مش بنقيسه بأجهزة، ده إحساس المريض نفسه. باقي الاختيارات (الضغط، الحرارة، معدل ضربات القلب) كلها <mark class=\"hl\">objective data</mark> لأنها بيانات قابلة للقياس بمعدات طبية.",
+      "lecture_name": "Introduction on health assessment 1",
+      "page_number": "12",
+      "difficulty": "easy",
+      "has_image": false
+    },
+    {
+      "id": 3,
+      "question_id": "HA0003",
+      "sequential_number": 3,
+      "question_type": "mcq",
+      "question_text": "A focused assessment is best described as:",
+      "highlight_terms": ["focused assessment"],
+      "options": {
+        "A": "A complete evaluation of all body systems",
+        "B": "An assessment that focuses on a specific problem or body system",
+        "C": "An emergency assessment for trauma patients",
+        "D": "A follow-up assessment after treatment"
+      },
+      "correct_answer": "B",
+      "explanation_egyptian": "الـ <b>focused assessment</b> (التقييم المركز) هو تقييم بيركز على مشكلة صحية معينة أو نظام عضوي محدد. مش شامل زي الـ comprehensive assessment، ولا طارئ زي الـ emergency assessment، ولا متابعة زي الـ follow-up assessment.",
+      "lecture_name": "Introduction on health assessment 1",
+      "page_number": "9",
+      "difficulty": "easy",
+      "has_image": false
+    },
+    {
+      "id": 4,
+      "question_id": "HA0004",
+      "sequential_number": 4,
+      "question_type": "mcq",
+      "question_text": "What is the correct order of physical examination techniques?",
+      "highlight_terms": ["physical examination", "techniques", "order"],
+      "options": {
+        "A": "Palpation, Inspection, Percussion, Auscultation",
+        "B": "Inspection, Palpation, Percussion, Auscultation",
+        "C": "Auscultation, Percussion, Palpation, Inspection",
+        "D": "Inspection, Auscultation, Percussion, Palpation"
+      },
+      "correct_answer": "B",
+      "explanation_egyptian": "الترتيب الصحيح لتقنيات الفحص الطبي هو: <b>Inspection</b> (المعاينة) أولاً بنبص على المريض، بعدين <b>Palpation</b> (الجس) بنحس بأيدينا، بعدين <b>Percussion</b> (القرع) بنطرق، وأخيراً <b>Auscultation</b> (السماع) بالسماعة الطبية.",
+      "lecture_name": "physical examination",
+      "page_number": "2",
+      "difficulty": "easy",
+      "has_image": false
+    },
+    {
+      "id": 5,
+      "question_id": "HA0005",
+      "sequential_number": 5,
+      "question_type": "mcq",
+      "question_text": "Which percussion note would you expect to hear over the liver?",
+      "highlight_terms": ["percussion", "liver"],
+      "options": {
+        "A": "Resonance",
+        "B": "Tympany",
+        "C": "Dullness",
+        "D": "Hyperresonance"
+      },
+      "correct_answer": "C",
+      "explanation_egyptian": "الـ <b>Dullness</b> (النغمة المكتومة) بتطلع لما القرع بيكون على منطقة فيها أنسجة صلبة أو سائلة زي <mark class=\"hl\">الكبد (liver)</mark>. الـ Resonance للرئة الطبيعية، Tympany للمعدة المليانة هواء، و Hyperresonance لحالات زي الانتفاخ الرئوي.",
+      "lecture_name": "physical examination",
+      "page_number": "20",
+      "difficulty": "medium",
+      "has_image": false
+    },
+    {
+      "id": 6,
+      "question_id": "HA0006",
+      "sequential_number": 6,
+      "question_type": "mcq",
+      "question_text": "Which of the following is NOT a function of the skin?",
+      "highlight_terms": ["NOT", "skin", "functions"],
+      "options": {
+        "A": "Protection",
+        "B": "Temperature regulation",
+        "C": "Vitamin C synthesis",
+        "D": "Sensation"
+      },
+      "correct_answer": "C",
+      "explanation_egyptian": "الجلد بيعمل <b>Vitamin D synthesis</b> مش Vitamin C! الوظائف الصحية للجلد بتشمل: Protection (الحماية)، Temperature regulation (تنظيم الحرارة)، Sensation (الإحساس)، و <mark class=\"hl\">Vitamin D synthesis</mark> (تكوين فيتامين د) لما الجلد يتعرض للشمس.",
+      "lecture_name": "3 assessment of skin,hair,nail",
+      "page_number": "6",
+      "difficulty": "easy",
+      "has_image": false
+    },
+    {
+      "id": 7,
+      "question_id": "HA0007",
+      "sequential_number": 7,
+      "question_type": "mcq",
+      "question_text": "In the Weber test, if the sound lateralizes to the left ear, this suggests:",
+      "highlight_terms": ["Weber test", "lateralization"],
+      "options": {
+        "A": "Sensorineural hearing loss in the right ear",
+        "B": "Conductive hearing loss in the left ear",
+        "C": "Normal hearing in both ears",
+        "D": "Both A and B are possible"
+      },
+      "correct_answer": "D",
+      "explanation_egyptian": "في الـ <b>Weber test</b>، لو الصوت راح للشمال، ممكن يكون في <mark class=\"hl\">conductive hearing loss</mark> في الأذن اليسرى (الصوت بيسمع أوضح في الأذن المصابة) أو <mark class=\"hl\">sensorineural hearing loss</mark> في الأذن اليمنى (الأذن السليمة بتسمع أكتر). الإجابتين ممكنة!",
+      "lecture_name": "Introduction on health assessment 1",
+      "page_number": "29",
+      "difficulty": "medium",
+      "has_image": false
+    },
+    {
+      "id": 8,
+      "question_id": "HA0008",
+      "sequential_number": 8,
+      "question_type": "mcq",
+      "question_text": "What is the normal capillary refill time?",
+      "highlight_terms": ["capillary refill", "normal"],
+      "options": {
+        "A": "Less than 2 seconds",
+        "B": "3-5 seconds",
+        "C": "5-7 seconds",
+        "D": "More than 10 seconds"
+      },
+      "correct_answer": "A",
+      "explanation_egyptian": "زمن امتلاء الشعيرات الطبيعي <b>(normal capillary refill time)</b> هو <mark class=\"hl\">أقل من ثانيتين</mark>. بنضغط على سرير الظفر وبنشوف اللون بيرجع في وقت أد. لو اتأخر، ده ممكن يدل على مشاكل في الدورة الدموية.",
+      "lecture_name": "Introduction on health assessment 1",
+      "page_number": "9",
+      "difficulty": "easy",
+      "has_image": false
+    },
+    {
+      "id": 9,
+      "question_id": "HA0009",
+      "sequential_number": 9,
+      "question_type": "mcq",
+      "question_text": "PERRLA is used to assess:",
+      "highlight_terms": ["PERRLA"],
+      "options": {
+        "A": "Heart sounds",
+        "B": "Lung sounds",
+        "C": "Pupil reactions",
+        "D": "Skin turgor"
+      },
+      "correct_answer": "C",
+      "explanation_egyptian": "الـ <b>PERRLA</b> اختصار لتقييم البؤبؤ: <b>P</b>upils <b>E</b>qual (متساويين)، <b>R</b>ound (مستديرين)، <b>R</b>eactive to <b>L</b>ight (بيردوا على الضوء)، <b>A</b>ccommodation (التكيف). بنستخدمه <mark class=\"hl\">لتقييم ردود فعل البؤبؤين</mark>.",
+      "lecture_name": "Introduction on health assessment 1",
+      "page_number": "9",
+      "difficulty": "easy",
+      "has_image": false
+    },
+    {
+      "id": 10,
+      "question_id": "HA0010",
+      "sequential_number": 10,
+      "question_type": "mcq",
+      "question_text": "When performing abdominal assessment, the correct order is:",
+      "highlight_terms": ["abdominal assessment", "order"],
+      "options": {
+        "A": "Inspection, Auscultation, Percussion, Palpation",
+        "B": "Inspection, Palpation, Percussion, Auscultation",
+        "C": "Auscultation, Inspection, Palpation, Percussion",
+        "D": "Palpation, Percussion, Auscultation, Inspection"
+      },
+      "correct_answer": "A",
+      "explanation_egyptian": "في تقييم البطن، الترتيب <mark class=\"hl\">مختلف!</mark> بنبدأ بـ <b>Inspection</b> (المعاينة)، بعدين <b>Auscultation</b> (السماع) <b>قبل</b> ما نلمس البطن، لأن اللمس ممكن يغير أصوات الأمعاء. بعدين <b>Percussion</b> (القرع)، وأخيراً <b>Palpation</b> (الجس).",
+      "lecture_name": "Abdominal assessment",
+      "page_number": "5",
+      "difficulty": "medium",
+      "has_image": false
+    },
+    {
+      "id": 11,
+      "question_id": "HA0011",
+      "sequential_number": 11,
+      "question_type": "mcq",
+      "question_text": "Identify the percussion sound shown in the image. What does it indicate?",
+      "highlight_terms": ["percussion", "image"],
+      "options": {
+        "A": "Resonance - normal lung",
+        "B": "Tympany - stomach with air",
+        "C": "Dullness - solid organ",
+        "D": "Flatness - muscle or bone"
+      },
+      "correct_answer": "A",
+      "explanation_egyptian": "الصورة بتوضح الـ <b>Resonance</b> (النغمة الرنانة) اللي بتطلع لما القرع بيكون على منطقة مليانة هواء، زي <mark class=\"hl\">الرئة الطبيعية (normal lung)</mark>. الصوت بيكون واضح ومتوسط في ارتفاعه.",
+      "lecture_name": "physical examination",
+      "page_number": "20",
+      "difficulty": "medium",
+      "has_image": true,
+      "image_path": "assets/images/1.png"
+    },
+    {
+      "id": 12,
+      "question_id": "HA0012",
+      "sequential_number": 12,
+      "question_type": "mcq",
+      "question_text": "Looking at the image, which anatomical structure is being demonstrated?",
+      "highlight_terms": ["anatomical", "image"],
+      "options": {
+        "A": "Carotid artery pulse",
+        "B": "Jugular venous pressure",
+        "C": "Thyroid gland",
+        "D": "Lymph nodes"
+      },
+      "correct_answer": "B",
+      "explanation_egyptian": "الصورة بتوضح قياس <b>Jugular Venous Pressure (JVP)</b> - ضغط الوريد الوداجي. ده فحص مهم لتقييم <mark class=\"hl\">الحالة القلبية</mark> وحجم السوائل في الجسم.",
+      "lecture_name": "Cardiovascular assessment",
+      "page_number": "15",
+      "difficulty": "medium",
+      "has_image": true,
+      "image_path": "assets/images/2.png"
+    },
+    {
+      "id": 13,
+      "question_id": "HA0013",
+      "sequential_number": 13,
+      "question_type": "mcq",
+      "question_text": "The image shows a clinical finding. What condition does it most likely indicate?",
+      "highlight_terms": ["clinical finding", "condition"],
+      "options": {
+        "A": "Clubbing of fingers",
+        "B": "Koilonychia (spoon nails)",
+        "C": "Onychomycosis",
+        "D": "Paronychia"
+      },
+      "correct_answer": "A",
+      "explanation_egyptian": "الصورة بتوضح <b>Clubbing</b> (تعجر الأظافر) - ده بيبقى علامة على مشاكل في <mark class=\"hl\">القلب أو الرئة</mark> زي أمراض القلب الخلقية أو سرطان الرئة.",
+      "lecture_name": "3 assessment of skin,hair,nail",
+      "page_number": "10",
+      "difficulty": "medium",
+      "has_image": true,
+      "image_path": "assets/images/4.png"
+    },
+    {
+      "id": 14,
+      "question_id": "HA0014",
+      "sequential_number": 14,
+      "question_type": "mcq",
+      "question_text": "Based on the image, which assessment technique is being performed?",
+      "highlight_terms": ["assessment technique", "image"],
+      "options": {
+        "A": "Light palpation",
+        "B": "Deep palpation",
+        "C": "Ballottement",
+        "D": "Percussion"
+      },
+      "correct_answer": "B",
+      "explanation_egyptian": "الصورة بتوضح <b>Deep Palpation</b> (الجس العميق) - بنستخدمه لفحص الأعضاء الداخلية والكتل في <mark class=\"hl\">البطن والحوض</mark>. لازم نكون حريصين وناخد موافقة المريض.",
+      "lecture_name": "Abdominal assessment",
+      "page_number": "8",
+      "difficulty": "medium",
+      "has_image": true,
+      "image_path": "assets/images/1.jpg"
+    },
+    {
+      "id": 15,
+      "question_id": "HA0015",
+      "sequential_number": 15,
+      "question_type": "mcq",
+      "question_text": "What is the significance of the finding shown in the image?",
+      "highlight_terms": ["significance", "finding"],
+      "options": {
+        "A": "Normal variant requiring no intervention",
+        "B": "Indicates chronic hypoxia",
+        "C": "Suggests iron deficiency anemia",
+        "D": "Sign of liver disease"
+      },
+      "correct_answer": "B",
+      "explanation_egyptian": "الصورة بتوضح تغيرات في الأظافر بتشير لـ <b>Chronic Hypoxia</b> (نقص الأكسجة المزمن). ده بيبقى مرتبط بأمراض <mark class=\"hl\">الرئة والقلب</mark> المزمنة.",
+      "lecture_name": "3 assessment of skin,hair,nail",
+      "page_number": "12",
+      "difficulty": "hard",
+      "has_image": true,
+      "image_path": "assets/images/2.jpg"
+    }
+  ]
+}
